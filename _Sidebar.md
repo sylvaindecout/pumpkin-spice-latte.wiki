@@ -1,0 +1,6 @@
+* [Getting started](#getting-started)
+* [Working agreement](Working-agreement)
+  * [Testing strategy](Working-agreement#testing-strategy)
+  * [Delivery workflow](Working-agreement#delivery-workflow)
+  * [Coding conventions](Working-agreement#coding-conventions)
+* [Tooling](Tooling)
