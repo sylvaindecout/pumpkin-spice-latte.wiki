@@ -9,7 +9,7 @@
 ## Javadoc
 
 Automatically download documentation:
-![Importing](doc/images/idea_importing.png)
+![Importing](https://github.com/sylvaindecout/pumpkin-spice-latte/assets/32018249/69146cfc-b57d-420e-bde9-b6ebb131258e)
 
 Show quick documentation on hover:
 ![Code Editing](doc/images/idea_hover.png)
