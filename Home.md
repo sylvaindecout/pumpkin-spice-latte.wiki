@@ -6,7 +6,7 @@
 
 # Organisation
 
-List of teams, along with scopes and members.
+* [Organisation](Organisation)
 
 # Business logic
 
@@ -14,10 +14,10 @@ List of teams, along with scopes and members.
 
 # Tooling
 
-* [Tooling](./Tooling)
+* [Tooling](Tooling)
 
 # Working agreement
 
-* [Testing strategy](testing_strategy.md)
-* [Delivery workflow](delivery_workflow.md)
-* [Coding conventions](coding_conventions.md)
+* [Testing strategy](Testing-strategy)
+* [Delivery workflow](Delivery-workflow)
+* [Coding conventions](Coding-conventions)
