@@ -1,14 +1,12 @@
-# Tooling
+# IDE: [IntelliJ IDEA Ultimate](https://www.jetbrains.com/idea)
 
-## IDE: [IntelliJ IDEA Ultimate](https://www.jetbrains.com/idea)
-
-### Plugins
+## Plugins
 
 * [Rainbow Brackets](https://plugins.jetbrains.com/plugin/10080-rainbow-brackets)
 * [Gitmoji Plus: Commit Button](https://plugins.jetbrains.com/plugin/12383-gitmoji-plus-commit-button)
 * [Mermaid](https://plugins.jetbrains.com/plugin/20146-mermaid)
 
-### Javadoc
+## Javadoc
 
 Automatically download documentation:
 ![Importing](doc/images/idea_importing.png)
