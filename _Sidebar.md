@@ -1,6 +1,7 @@
 * [Getting started](#getting-started)
 * [Organisation](Organisation)
 * [Features](Features)
+  * [Glossary](Features#glossary)
   * [Business rules](Features#business-rules)
   * [Roadmap](Features#roadmap)
 * [Working agreement](Working-agreement)
