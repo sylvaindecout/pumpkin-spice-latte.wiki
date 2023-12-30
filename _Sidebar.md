@@ -1,4 +1,5 @@
 * [Getting started](#getting-started)
+* [Organisation](Organisation)
 * [Working agreement](Working-agreement)
   * [Testing strategy](Working-agreement#testing-strategy)
   * [Delivery workflow](Working-agreement#delivery-workflow)
