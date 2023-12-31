@@ -16,19 +16,19 @@
 
 Display list of drinks, including name and unit price for each drink.
 
-<img width="200" alt="Display menu" src="https://github.com/sylvaindecout/pumpkin-spice-latte/assets/32018249/5bf2e83b-27d6-4d66-8aca-e226af2753c9">
+<img width="150" alt="Display menu" src="https://github.com/sylvaindecout/pumpkin-spice-latte/assets/32018249/5bf2e83b-27d6-4d66-8aca-e226af2753c9">
 
 ## Display invoices
 
 Display list of invoices, including order and total price.
 
-<img width="400" alt="Display invoices" src="https://github.com/sylvaindecout/pumpkin-spice-latte/assets/32018249/4c59ba21-2713-4c9d-83f7-5452cfb092fd">
+<img width="250" alt="Display invoices" src="https://github.com/sylvaindecout/pumpkin-spice-latte/assets/32018249/4c59ba21-2713-4c9d-83f7-5452cfb092fd">
 
 ## Display drinks in preparation
 
 Display list of drinks pending preparation. The refresh rate is every 5 seconds.
 
-<img width="500" alt="Display drinks in preparation" src="https://github.com/sylvaindecout/pumpkin-spice-latte/assets/32018249/2b49cbe3-1620-4c66-b3bf-4c548d1b671f">
+<img width="300" alt="Display drinks in preparation" src="https://github.com/sylvaindecout/pumpkin-spice-latte/assets/32018249/2b49cbe3-1620-4c66-b3bf-4c548d1b671f">
 
 ## Place an order
 
