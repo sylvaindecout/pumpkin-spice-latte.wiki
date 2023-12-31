@@ -53,8 +53,6 @@ sequenceDiagram
     end
 ```
 
-<img width="280" alt="Step 1" src="https://github.com/sylvaindecout/pumpkin-spice-latte/assets/32018249/f0156956-5aa0-43b6-80cd-ae0ff2c53a3e"> <img width="280" alt="Step 2" src="https://github.com/sylvaindecout/pumpkin-spice-latte/assets/32018249/28adcb6a-24a3-4e5b-bf6f-dce65ef1ea93"> <img width="280" alt="Step 3" src="https://github.com/sylvaindecout/pumpkin-spice-latte/assets/32018249/5f43463c-86ca-4035-80ce-cf6688220419">
-
 * The order includes customer name, drink selected from menu (cf. [Display menu](#display-menu)) and quantity.
 * Nominal case: 
   * The invoice is displayed (cf. [Display invoices](#display-invoices)).
@@ -62,5 +60,7 @@ sequenceDiagram
 * Order is rejected if selected drink is not found in menu.
 * Order is rejected if required quantity is not available in stock for any required ingredient.
 * If stock is unknown, all ingredients are considered as unavailable.
+
+<img width="280" alt="Step 1" src="https://github.com/sylvaindecout/pumpkin-spice-latte/assets/32018249/f0156956-5aa0-43b6-80cd-ae0ff2c53a3e"> <img width="280" alt="Step 2" src="https://github.com/sylvaindecout/pumpkin-spice-latte/assets/32018249/28adcb6a-24a3-4e5b-bf6f-dce65ef1ea93"> <img width="280" alt="Step 3" src="https://github.com/sylvaindecout/pumpkin-spice-latte/assets/32018249/5f43463c-86ca-4035-80ce-cf6688220419">
 
 # 🚧 Roadmap
