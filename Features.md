@@ -16,13 +16,13 @@
 
 Display list of drinks, including name and unit price for each drink.
 
-<img width="300" alt="Display menu" src="https://github.com/sylvaindecout/pumpkin-spice-latte/assets/32018249/5bf2e83b-27d6-4d66-8aca-e226af2753c9">
+<img width="200" alt="Display menu" src="https://github.com/sylvaindecout/pumpkin-spice-latte/assets/32018249/5bf2e83b-27d6-4d66-8aca-e226af2753c9">
 
 ## Display invoices
 
 Display list of invoices, including order and total price.
 
-<img width="500" alt="Display invoices" src="https://github.com/sylvaindecout/pumpkin-spice-latte/assets/32018249/4c59ba21-2713-4c9d-83f7-5452cfb092fd">
+<img width="400" alt="Display invoices" src="https://github.com/sylvaindecout/pumpkin-spice-latte/assets/32018249/4c59ba21-2713-4c9d-83f7-5452cfb092fd">
 
 ## Display drinks in preparation
 
