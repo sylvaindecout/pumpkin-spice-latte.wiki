@@ -2,7 +2,7 @@
 * [Organisation](Organisation)
 * [Features](Features)
   * [Glossary](Features#glossary)
-  * [Business rules](Features#business-rules)
+  * [Features](Features#features)
   * [Roadmap](Features#roadmap)
 * [Working agreement](Working-agreement)
   * [Testing strategy](Working-agreement#testing-strategy)
