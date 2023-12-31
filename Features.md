@@ -28,7 +28,7 @@ Display list of invoices, including order and total price.
 
 Display list of drinks pending preparation. The refresh rate is every 5 seconds.
 
-<img width="300" alt="Display drinks in preparation" src="https://github.com/sylvaindecout/pumpkin-spice-latte/assets/32018249/2b49cbe3-1620-4c66-b3bf-4c548d1b671f">
+<img width="280" alt="Display drinks in preparation" src="https://github.com/sylvaindecout/pumpkin-spice-latte/assets/32018249/2b49cbe3-1620-4c66-b3bf-4c548d1b671f">
 
 ## Place an order
 
