@@ -10,7 +10,27 @@
 |  Staff   | People working for Pumpkin Spice Latte™.<br/>Their mandate includes taking orders, receiving payment, preparing drinks and serving drinks.                                                                   |
 |  Stock   | All ingredients that are currently available to be sold to customers.                                                                                                                                        |
 
-# When a customer places an order
+# Features
+
+## Display menu
+
+Display list of drinks, including name and unit price for each drink.
+
+![Display menu](https://github.com/sylvaindecout/pumpkin-spice-latte/assets/32018249/5bf2e83b-27d6-4d66-8aca-e226af2753c9)
+
+## Display invoices
+
+Display list of invoices, including order and total price.
+
+![Display invoices](https://github.com/sylvaindecout/pumpkin-spice-latte/assets/32018249/4c59ba21-2713-4c9d-83f7-5452cfb092fd)
+
+## Display drinks in preparation
+
+Display list of drinks pending preparation. The refresh rate is every 5 seconds.
+
+![Display drinks in preparation](https://github.com/sylvaindecout/pumpkin-spice-latte/assets/32018249/2b49cbe3-1620-4c66-b3bf-4c548d1b671f)
+
+## Place an order
 
 ```mermaid
 sequenceDiagram
@@ -33,6 +53,14 @@ sequenceDiagram
     end
 ```
 
-# 🚧 Business rules
+![Step 1](https://github.com/sylvaindecout/pumpkin-spice-latte/assets/32018249/f0156956-5aa0-43b6-80cd-ae0ff2c53a3e) ![Step 2](https://github.com/sylvaindecout/pumpkin-spice-latte/assets/32018249/28adcb6a-24a3-4e5b-bf6f-dce65ef1ea93) ![Step 3](https://github.com/sylvaindecout/pumpkin-spice-latte/assets/32018249/5f43463c-86ca-4035-80ce-cf6688220419)
+
+* The order includes customer name, drink selected from menu (cf. [Display menu](#display-menu)) and quantity.
+* Nominal case: 
+  * The invoice is displayed (cf. [Display invoices](#display-invoices)).
+  * All ordered drinks are displayed (cf. [Display drinks in preparation](#display-drinks-in-preparation)).
+* Order is rejected if selected drink is not found in menu.
+* Order is rejected if required quantity is not available in stock for any required ingredient.
+* If stock is unknown, all ingredients are considered as unavailable.
 
 # 🚧 Roadmap
