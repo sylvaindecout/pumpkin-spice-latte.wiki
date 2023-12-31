@@ -7,16 +7,16 @@
 * Frontend
   * Karma, Jasmine
 * API testing
-  * Dredd, Docker-compose
+  * API compliance with the contract is tested with *Dredd*. These tests rely on *Docker-compose* so that they can be run autonomously.
 * End-to-end tests
-  * Cypress, Docker-compose
+  * End-to-end tests are implemented by QA engineers with *Cypress*. They rely on *Docker-compose* so that they can be run autonomously.
 * Stress / performance tests
-  * Gatling
-  * :warning: Env requirements
+  * Stress and performance tests are implemented by QA engineers with *Gatling*. Reports are published in a HTTP server restricted to internal users.
+  * :warning: The requirements of the environment used to run the tests need to be considered in order for test results to prove relevant.
 * Pentesting
-  * Manual
+  * Penetration tests are performed manually by a dedicated team.
 * Exploratory
-  * Manual
+  * Exploratory tests are performed manually by QA engineers.
 
 # Delivery workflow
 
