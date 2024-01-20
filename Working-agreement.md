@@ -20,7 +20,7 @@
 
 # Delivery workflow
 
-![Pipelines](https://github.com/sylvaindecout/pumpkin-spice-latte/assets/32018249/ff575689-72be-430b-ab66-182c7b6be614)
+![Pipelines](https://github.com/sylvaindecout/pumpkin-spice-latte/assets/32018249/c7401c05-fd79-4639-90cc-cf7f0eb4ccf6)
 
 1. Source code update is pushed to Git repository
 2. Push triggers CI/CD pipeline
