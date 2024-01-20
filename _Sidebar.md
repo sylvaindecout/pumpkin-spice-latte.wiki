@@ -4,7 +4,7 @@
   * [Glossary](Features#glossary)
   * [Features](Features#features)
   * [Roadmap](Features#roadmap)
-* [Working agreement](Working-agreement)
+* [Working practices](Working-agreement)
   * [Testing strategy](Working-agreement#testing-strategy)
   * [Delivery workflow](Working-agreement#delivery-workflow)
   * [Coding conventions](Working-agreement#coding-conventions)
