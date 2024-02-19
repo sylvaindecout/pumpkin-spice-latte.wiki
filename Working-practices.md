@@ -21,8 +21,8 @@
 # Delivery workflow
 
 <picture>
-  <source media="(prefers-color-scheme: light)" srcset="[../images/light-shared_kernel.svg](https://github.com/sylvaindecout/pumpkin-spice-latte/assets/32018249/c7401c05-fd79-4639-90cc-cf7f0eb4ccf6)" />
-  <img src="[../images/dark-shared_kernel.svg](https://github.com/sylvaindecout/pumpkin-spice-latte/assets/32018249/4bb44461-643b-4907-a7d5-01fa35e26dae)" alt="Pipelines" title="Pipelines" />
+  <source media="(prefers-color-scheme: light)" srcset="https://github.com/sylvaindecout/pumpkin-spice-latte/assets/32018249/c7401c05-fd79-4639-90cc-cf7f0eb4ccf6" />
+  <img src="https://github.com/sylvaindecout/pumpkin-spice-latte/assets/32018249/4bb44461-643b-4907-a7d5-01fa35e26dae" alt="Pipelines" title="Pipelines" />
 </picture>
 
 1. Source code update is pushed to Git repository
